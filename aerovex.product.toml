@@ -1,0 +1,10 @@
+[product]
+id = "shaft"
+name = "Shaft — Zero-DRM Offline Universal Media & Archive Transcoder"
+class = "public_free"
+ui = "strata-v2"
+
+[avpk]
+version = 0
+offline_lease = false
+allow_jit_dynamic_code = false

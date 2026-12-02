@@ -1,0 +1,21 @@
+[package]
+name = "shaft-ui"
+description = "Shaft — Pure Strata v2 RSX & Aerovex Design Desktop Shell (PublicFree, Zero-DRM)"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+aerovex_design = { path = "../../../design" }
+avpk_entitlements = { path = "../../../avpk/crates/avpk_entitlements" }
+shaft-archive = { workspace = true }
+strata = { package = "strata-ui", path = "../../../../../strataui/strata/crates/strata", default-features = false, features = ["tailwind"] }
+strata-dom = { path = "../../../../../strataui/strata/crates/core/strata_dom" }
+strata-macro = { path = "../../../../../strataui/strata/crates/core/strata_macro" }
+
+[[bin]]
+name = "shaft"
+path = "src/main.rs"

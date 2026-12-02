@@ -1,0 +1,6 @@
+Aerovex Shaft — Third-Party Software Notices
+============================================
+
+Shaft is a PublicFree, zero-DRM utility governed by `deny.toml` (MIT / Apache-2.0
+and permissive open-source licenses). It links ZERO commercial DRM crates
+(`avpk_core`, `avpk_runtime`, `avpk_product`).

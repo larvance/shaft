@@ -13,3 +13,8 @@ dist-release/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Security Hygiene (Ratchet R8)
+dist-release/
+dist/
+*.AppImage

@@ -1,0 +1,42 @@
+# Aerovex Monorepo — Canonical Third-Party License, Ban, Advisory, and Source Policy (cargo-deny 0.20)
+# Enforces closed-source commercial binary distribution safety across all Aerovex workspaces:
+# - Zero copyleft (GPL/AGPL) contamination in proprietary crates
+# - Zero unapproved registries or unpinned remote git sources
+# - Consistent license allowlist across all proprietary and runtime crates
+
+[graph]
+all-features = false
+no-default-features = false
+
+[licenses]
+version = 2
+confidence-threshold = 0.8
+allow = [
+    "0BSD",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-1-Clause",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "BSL-1.0",
+    "CC0-1.0",
+    "CDLA-Permissive-2.0",
+    "ISC",
+    "MIT",
+    "Unicode-3.0",
+    "Unlicense",
+    "Zlib",
+]
+
+[licenses.private]
+ignore = true
+
+[bans]
+multiple-versions = "allow"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []
