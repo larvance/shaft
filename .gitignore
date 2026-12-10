@@ -2,6 +2,7 @@
 **/*.rs.bk
 node_modules/
 dist/
+dist-release/
 
 # IDE & Editor files
 .idea/
@@ -12,3 +13,8 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Security Hygiene (Ratchet R8)
+dist-release/
+dist/
+*.AppImage
